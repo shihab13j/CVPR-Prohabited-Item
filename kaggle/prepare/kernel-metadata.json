@@ -1,0 +1,20 @@
+{
+ "id": "kishormorol/xguard-prepare",
+ "title": "xguard-prepare",
+ "code_file": "xguard-prepare.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "khanhbtq99/sixray",
+  "witsarutsarai/sixray-p1",
+  "banan41k/xray-contraband-detection",
+  "newashish/hixray",
+  "alirzaei/opixray-yolo"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

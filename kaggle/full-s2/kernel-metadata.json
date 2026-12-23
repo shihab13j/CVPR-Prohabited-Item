@@ -1,0 +1,18 @@
+{
+ "id": "kishormorol/xguard-full-2",
+ "title": "xguard-full-2",
+ "code_file": "xguard_full.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "kishormorol/xguard-pack"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "kishormorol/xguard-full-1"
+ ],
+ "model_sources": []
+}

@@ -1,0 +1,16 @@
+{
+ "id": "kishormorol/xguard-full",
+ "title": "xguard-full",
+ "code_file": "xguard-full.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "kishormorol/xguard-pack"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}
